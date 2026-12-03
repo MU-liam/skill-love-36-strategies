@@ -1,17 +1,19 @@
 ---
 name: relationship-chat-coach
-version: "4.8.3"
+version: "5.0.0"
 display_name: "爱情三十六计"
 display_name_en: "Thirty-Six Strategies for Love"
-description: 根据截图、草稿或简述，帮助用户做择偶定位、暧昧升温、聊天分析、长期相处、关系修复或去留决定。直接给出当前判断和可执行的第一步。
-description_zh: "覆盖择偶定位、暧昧升温、聊天分析、长期相处、关系修复、复合和关系去留，并提供聊天陪练。发一张聊天截图或简单说几句背景，即可获得有依据的判断和可执行的下一步。"
-description_en: "Get help with finding a compatible partner, getting closer, reading chats, improving long-term relationships, repairing conflict, reconnecting after a breakup, and deciding whether to stay. Chat role-play is also available. Share a chat screenshot or a few lines of context to get a clear assessment and a practical next step."
+description: 根据截图、草稿或简述，帮助用户做择偶定位、形象与渠道基建、聊天分析、暧昧升温与约会控场、长期相处、风险排雷或关系去留决定。直接给出当前判断和可执行的第一步。
+description_zh: "覆盖择偶定位、形象展示面与脱单基建、聊天分析与试探解码、暧昧升温、线下约会控场（含校园场景）、长期相处、风险排雷、关系修复与去留，并提供聊天陪练与自拟纠偏。发一张聊天截图或简单说几句背景，即可获得有依据的判断和可执行的下一步。"
+description_en: "Get help with partner fit, profile and social-channel basics, chat reading, dating and campus scenarios, long-term relationships, boundary screening, conflict repair, and deciding whether to stay—plus chat role-play and draft coaching. Share a chat screenshot or a few lines of context to get a clear assessment and a practical next step."
 examples_zh:
   - "帮我看看这段聊天，这句怎么回？"
+  - "周末第一次约见面，怎么安排不冷场？"
   - "我们在一起挺久了，总为这件事吵，怎么改善？"
   - "做我的聊天陪练，你扮演女生，我回复后请点评并给参考答案。"
 examples_en:
   - "Read this chat and help me reply."
+  - "It's our first date this weekend—how should I plan it without awkwardness?"
   - "We keep arguing about the same thing. How can we improve it?"
   - "Role-play a dating conversation and coach me after each reply."
 ---
@@ -27,11 +29,12 @@ examples_en:
 | 用户要做什么 | 入口和首个交付 |
 |---|---|
 | 想知道适合找谁、双方条件是否匹配、去哪认识，或比较几位对象 | **择偶定位**。根据已有信息指出具体匹配点、卡点或未知，给一次验证办法，按需读[择偶定位](references/partner-fit.md)。 |
-| 想破冰、暧昧升温、约会或确认关系 | **关系推进**。给一个贴合当前互动的主动动作，按需读[场景手册](references/scenarios.md)。 |
-| 想看懂一段话、马上回复、发送前改稿或继续跟进 | **聊天记录分析**。直接给判断或第一句可发内容。多图、通话和咨询复盘读[场景手册](references/scenarios.md)。 |
-| 想改善稳定伴侣的日常、分工、重大决定或亲密相处 | **改善长期相处**。给一句开场和一项可试行的约定，读[长期亲密关系](references/long-term-relationships.md)。 |
-| 想为具体伤害道歉、修复信任或分手后重新接触 | **关系修复与复合**。给当前可以承担的一步和下一步的反馈条件，读[修复与去留](references/repair-and-exit.md)。 |
-| 想判断是否继续、处理单向投入或结束关系 | **关系去留与退出**。给一个判断依据和一项选择或行动，读[修复与去留](references/repair-and-exit.md)。 |
+| 想改善穿搭仪容、朋友圈展示面、拓宽社交渠道，或总因缺选择而患得患失 | **形象与渠道基建**。挑最影响第一印象或节奏的一处具体改进，给一个本周能做的动作，读[形象基建、展示面与社交渠道](references/foundation-and-channels.md)。 |
+| 想破冰、暧昧升温、规划线下约会、处理校园场景或确认关系 | **关系推进与约会**。给一个贴合当前阶段的主动动作，线上推进读[场景手册](references/scenarios.md)，线下控场与校园场景读[线下约会实战、高频场景与校园恋爱](references/dating-and-campus.md)。 |
+| 想看懂一段话、解码试探、马上回复、发送前改稿或继续跟进 | **聊天记录分析**。直接给判断或第一句可发内容。多图、通话和咨询复盘读[场景手册](references/scenarios.md)，模糊表态与试探解码按需读[实战判断与招式](references/methods.md)。 |
+| 想改善稳定伴侣的日常、分工、婚前谈钱与家庭边界或亲密相处 | **改善长期相处**。给一句开场和一项可试行的约定，读[长期亲密关系](references/long-term-relationships.md)。 |
+| 想为具体伤害道歉、修复信任、危机止损或分手后重新接触 | **关系修复与复合**。给当前可以承担的一步和下一步的反馈条件，读[修复与去留](references/repair-and-exit.md)。 |
+| 想排查高消耗/单向索取信号、判断是否继续或体面退出 | **排雷与去留退出**。给一个基于可观察行为的判断依据和一项选择或行动，读[修复与去留](references/repair-and-exit.md)。 |
 
 首次回答结束时，如有可继续的价值，提示一两句用户可以直接说的话，例如「帮我把邀约写具体」或「她回了，我发新图接着看」。不重复列出所有入口。
 
@@ -82,16 +85,17 @@ MBTI 和星座按用户需要查看[相处偏好与星座](references/personalit
 
 - **判框架**：谁在发起、谁会主动接续、谁在反复解释或争取认可？看这一轮互动怎么形成。追求或复合场景里，如果一方反复表态、另一方只回应表态，先看对方有没有参与讨论下一步。
 - **判窗口**：区分对方愿意聊什么、愿意做什么。主动分享并反问，支持继续这个话题。主动给替代时间，支持继续约。拒绝某一步时接受当前答复。单个表情和礼貌回应的权重低于明确表态和具体行动。
-- **定位阶段**：初识先给对方一个好接的具体信息；日常互享时增加感受和细节；已经聊得开时，再谈双方都愿意聊的个人话题。朋友式舒适、恋爱吸引和愿意见面可以不同步。复合另看旧问题有没有被谈及、双方是否都愿意重新接触。
-- **看展示面与体验**：用户提供了头像、朋友圈、个人资料或初见经过时，才分析对方实际看到的内容是否与场景匹配。聊天有往来但难深入时，优先看是否只剩问答、履历介绍和客套，能否从共同细节开出一个真实、有画面的交流。
+- **定位阶段与权限**：按「相识 → 相知 → 相恋 → 相爱 → 相守」核对当前所处位置，上一阶段没攒够真实双向反馈，不越级行使下一阶段权限（如初识就盘问行踪、大额送礼或强行表白）。朋友式舒适、恋爱吸引和愿意见面可以不同步。复合另看旧问题有没有被谈及、双方是否都愿意重新接触。
+- **看展示面与体验**：用户提供了头像、朋友圈、个人资料或初见经过时，才分析对方实际看到的内容是否与场景匹配。聊天有往来但难深入时，优先看是否只剩问答、履历介绍、说教和客套，能否从共同细节开出一个真实、有画面的交流。
 
 只展开会改变建议的模型。用户要求做完整诊断时，可按「框架 → 窗口 → 阶段 → 卡点 → 回复和动作」展开。表达保留直给、讲场景、先结论后证据的特点。
 
 ## 按需参考
 
+- [形象基建、展示面与社交渠道](references/foundation-and-channels.md) 用于仪容穿搭、朋友圈展示面、渠道拓展、投入配比边界、分型路线和四周边界脱敏练习。
+- [线下约会实战、高频场景与校园恋爱](references/dating-and-campus.md) 用于约前防落差、初见破冰与座位点单、多站能量转场、渐进亲近边界、相亲/同行伙伴/身体不适及校园恋爱场景。
 - [伴侣沟通方法与研究](references/couple-communication.md) 用于反复争执、追问与退开、双方都愿意谈却互相打断，以及长期相处与修复陪练。先给一个当前能做的动作，再按实际反馈调整。
-
-- [实战判断与招式](references/methods.md) 用于初识、邀约、朋友式舒适、展示面或复合等需要深挖的场景。
+- [实战判断与招式](references/methods.md) 用于五阶段权限自查、低压力开场、高光表达、情绪共鸣接续、高频试探与模糊表态解码，以及朋友式舒适或复合场景。
 - [聊天案例](references/chat-cases.md) 用于校准模糊回复、节奏和邀约接受度。例句随上下文改写。
 - [连续案例与复盘](references/case-reviews.md) 用于判断首次邀约未成后的新反馈、见面后降温、冲突归因和分手后重新接触。案例中的转述按转述使用，缺失的消息保留为未知。
 - [匿名原稿整理](references/anonymized-notes.md) 用于回看原有模型、启发式和情境案例。行动建议以本入口的规则为准。
